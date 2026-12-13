@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu-server in een virtuele machine — Abdalla Ibrahim</title>
+    <meta name="description"
+        content="Hoe Abdalla Ibrahim een Ubuntu-server installeerde in VirtualBox en die beheerde via de command line en SSH.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+</head>
+
+<body class="bg-[#F3D6C7] text-[#38221D]">
+    <a href="#inhoud"
+        class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar
+        de inhoud</a>
+
+    <div id="top" class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4">
+        <header
+            class="relative z-20 flex flex-wrap items-center justify-between gap-4 bg-white rounded-2xl border border-[#38221D]/20 p-4">
+            <a href="index.html" class="flex items-center gap-3 font-bold tracking-tight hover:underline">
+                <img src="images/logo.svg" alt="" width="40" height="40" class="size-10">
+                <span>Abdalla Ibrahim</span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="peer sr-only">
+            <label for="menu-toggle"
+                class="md:hidden flex cursor-pointer items-center gap-2 rounded-lg border border-[#38221D]/20 px-3 py-2 text-sm hover:bg-[#F3D6C7]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" class="size-5">
+                    <path d="M4 6h16" />
+                    <path d="M4 12h16" />
+                    <path d="M4 18h16" />
+                </svg>
+                Menu
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block w-full md:w-auto">
+                <ul class="flex flex-col md:flex-row md:items-center gap-1 text-sm">
+                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Home</a></li>
+                    <li id="portfolio-menu-item" class="relative">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false"
+                                aria-controls="submenu-projecten" class="rounded-lg p-2 hover:bg-[#F3D6C7]">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                                <span class="sr-only">Toon projecten</span>
+                            </button>
+                        </div>
+                        <ul id="submenu-projecten" hidden
+                            class="space-y-1 pl-4 md:absolute md:right-0 md:top-full md:z-30 md:mt-2 md:w-72 md:rounded-xl md:border md:border-[#38221D]/20 md:bg-white md:p-2 md:shadow-lg">
+                            <li><a href="project-portfoliowebsite.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Mijn portfoliowebsite</a></li>
+                            <li><a href="project-netwerk-packet-tracer.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Netwerk in Packet Tracer</a>
+                            </li>
+                            <li><a href="project-linux-server.html" aria-current="page"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Ubuntu-server in een virtuele
+                                    machine</a></li>
+                            <li><a href="project-windows-pc.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Windows-pc installeren en
+                                    beveiligen</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project
+                                    5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project
+                                    6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <main id="inhoud" class="lg:col-span-2 bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <a href="portfolio.html"
+                    class="inline-flex items-center gap-2 text-sm underline hover:no-underline"><svg aria-hidden="true"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="size-4">
+                        <path d="M19 12H5" />
+                        <path d="m12 19-7-7 7-7" />
+                    </svg> Terug naar het portfolio</a>
+                <ul class="mt-6 flex flex-wrap gap-2">
+                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">Systemen</li>
+                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">School</li>
+                </ul>
+                <h1 class="mt-2 text-2xl md:text-4xl font-bold tracking-tight">Ubuntu-server in een virtuele machine
+                </h1>
+                <p class="mt-3 max-w-2xl leading-relaxed">Een server heeft meestal geen scherm of muis: je beheert hem
+                    op afstand via tekstcommando's. In dit project installeerde ik Ubuntu Server in een virtuele machine
+                    en leerde ik hem volledig via de command line beheren.</p>
+
+                <figure class="mt-6">
+                    <img src="images/project-linux.svg"
+                        alt="Een terminalvenster met de commando's ssh abdalla@server, sudo apt update en sudo ufw status, met als antwoord dat de firewall actief is."
+                        width="1600" height="1000" class="h-auto w-full rounded-xl border border-[#38221D]/20">
+                    <figcaption class="mt-2 text-xs">Op afstand verbonden met de server via SSH.</figcaption>
+                </figure>
+
+                <section aria-labelledby="doel" class="mt-8 max-w-2xl">
+                    <h2 id="doel" class="text-xl font-bold tracking-tight mb-2">Doel</h2>
+                    <p class="leading-relaxed">Leren werken met Linux zonder grafische omgeving, zoals een
+                        systeembeheerder dat dagelijks doet: software installeren, gebruikers beheren, rechten instellen
+                        en de server beveiligen.</p>
+                </section>
+
+                <section aria-labelledby="gemaakt" class="mt-8 max-w-2xl">
+                    <h2 id="gemaakt" class="text-xl font-bold tracking-tight mb-3">Wat ik maakte</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg><span>Een virtuele machine in VirtualBox met Ubuntu Server erop.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg><span>Een netwerkinstelling waarmee ik vanaf mijn eigen computer via SSH op de server
+                                inlog.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg><span>Gebruikers en groepen, met de juiste lees- en schrijfrechten op mappen.</span>
+                        </li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg><span>Updates en extra software geïnstalleerd met apt.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg><span>Een firewall met UFW die alleen het verkeer toelaat dat nodig is.</span></li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="aanpak" class="mt-8 max-w-2xl">
+                    <h2 id="aanpak" class="text-xl font-bold tracking-tight mb-3">Aanpak</h2>
+                    <ol class="list-decimal list-outside space-y-2 pl-5 text-sm leading-relaxed marker:font-bold">
+                        <li>Ik maakte een virtuele machine aan en installeerde Ubuntu Server.</li>
+                        <li>Daarna leerde ik de belangrijkste commando's om door mappen te navigeren en bestanden te
+                            bewerken.</li>
+                        <li>Ik zette SSH aan, zodat ik de server vanaf mijn laptop kon beheren.</li>
+                        <li>Tot slot maakte ik gebruikers aan, stelde ik rechten in en zette ik de firewall aan.</li>
+                    </ol>
+                </section>
+
+                <section aria-labelledby="geleerd" class="mt-8 max-w-2xl rounded-xl bg-[#F3D6C7]/50 p-6">
+                    <h2 id="geleerd" class="text-xl font-bold tracking-tight mb-2">Wat ik leerde</h2>
+                    <p class="text-sm leading-relaxed">In het begin voelde werken zonder muis onwennig, maar ik merkte
+                        snel hoe krachtig de command line is. Ik leerde ook dat je een virtuele machine kunt terugzetten
+                        met een snapshot. Daardoor durfde ik meer te experimenteren, want een fout is snel hersteld.</p>
+                </section>
+                <nav aria-label="Andere projecten" class="mt-10 grid grid-cols-2 gap-4">
+                    <a href="project-netwerk-packet-tracer.html"
+                        class="flex flex-col rounded-xl border border-[#38221D]/20 p-4 hover:bg-[#F3D6C7]/50"><span
+                            class="text-xs">Vorig project</span><span class="font-bold">Netwerk in Packet
+                            Tracer</span></a>
+                    <a href="project-windows-pc.html"
+                        class="flex flex-col rounded-xl border border-[#38221D]/20 p-4 text-right hover:bg-[#F3D6C7]/50"><span
+                            class="text-xs">Volgend project</span><span class="font-bold">Windows-pc installeren en
+                            beveiligen</span></a>
+                </nav>
+            </main>
+
+            <aside class="flex flex-col gap-6 self-start bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <section aria-labelledby="info-titel">
+                    <h2 id="info-titel" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">
+                        Projectinfo</h2>
+                    <dl class="space-y-2 text-sm">
+                        <div>
+                            <dt class="font-bold">Soort</dt>
+                            <dd>Labo-opdracht</dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold">Jaar</dt>
+                            <dd>2026</dd>
+                        </div>
+                        <div>
+                            <dt class="font-bold">Status</dt>
+                            <dd>Afgerond</dd>
+                        </div>
+                    </dl>
+                </section>
+                <section aria-labelledby="tech-titel">
+                    <h2 id="tech-titel" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">
+                        Technologieën</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg> VirtualBox</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg> Ubuntu Server</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg> Bash</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg> SSH</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="size-5 shrink-0">
+                                <path d="M20 6 9 17l-5-5" />
+                            </svg> apt en UFW</li>
+                    </ul>
+                </section>
+                <a href="portfolio.html"
+                    class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] px-4 py-2 text-sm font-bold hover:bg-[#38221D] hover:text-white"><svg
+                        aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                        <path d="M19 12H5" />
+                        <path d="m12 19-7-7 7-7" />
+                    </svg> terug naar portfolio</a>
+            </aside>
+        </div>
+
+        <footer
+            class="grid grid-cols-1 sm:grid-cols-3 items-center gap-4 rounded-2xl bg-[#38221D] p-4 text-sm text-[#F3D6C7]">
+            <p>Abdalla Ibrahim<br>Systeem- en netwerkbeheer, AP Hogeschool</p>
+            <p>Contact<br><a href="mailto:abdallasid8@gmail.com"
+                    class="underline hover:no-underline">abdallasid8@gmail.com</a></p>
+            <div class="flex items-center justify-between gap-4">
+                <p>&copy; 2026 Abdalla Ibrahim<br>Alle rechten voorbehouden</p>
+                <a href="#top"
+                    class="rounded-full border-2 border-[#F3D6C7] p-2 hover:bg-[#F3D6C7] hover:text-[#38221D]">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                        <path d="m5 12 7-7 7 7" />
+                        <path d="M12 19V5" />
+                    </svg>
+                    <span class="sr-only">Terug naar boven</span>
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

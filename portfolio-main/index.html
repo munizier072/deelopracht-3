@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdalla Ibrahim — student systeem- en netwerkbeheer</title>
+    <meta name="description"
+        content="Portfolio van Abdalla Ibrahim, student systeem- en netwerkbeheer aan AP Hogeschool. Lees wie ik ben en bekijk mijn projecten.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+</head>
+
+<body class="bg-[#F3D6C7] text-[#38221D]">
+    <a href="#inhoud"
+        class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar
+        de inhoud</a>
+
+    <div id="top" class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4">
+        <header
+            class="relative z-20 flex flex-wrap items-center justify-between gap-4 bg-white rounded-2xl border border-[#38221D]/20 p-4">
+            <a href="index.html" class="flex items-center gap-3 font-bold tracking-tight hover:underline">
+                <img src="images/logo.svg" alt="" width="40" height="40" class="size-10">
+                <span>Abdalla Ibrahim</span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="peer sr-only">
+            <label for="menu-toggle"
+                class="md:hidden flex cursor-pointer items-center gap-2 rounded-lg border border-[#38221D]/20 px-3 py-2 text-sm hover:bg-[#F3D6C7]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" class="size-5">
+                    <path d="M4 6h16" />
+                    <path d="M4 12h16" />
+                    <path d="M4 18h16" />
+                </svg>
+                Menu
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block w-full md:w-auto">
+                <ul class="flex flex-col md:flex-row md:items-center gap-1 text-sm">
+                    <li><a href="index.html" aria-current="page"
+                            class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Home</a></li>
+                    <li id="portfolio-menu-item" class="relative">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false"
+                                aria-controls="submenu-projecten" class="rounded-lg p-2 hover:bg-[#F3D6C7]">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                                <span class="sr-only">Toon projecten</span>
+                            </button>
+                        </div>
+                        <ul id="submenu-projecten" hidden
+                            class="space-y-1 pl-4 md:absolute md:right-0 md:top-full md:z-30 md:mt-2 md:w-72 md:rounded-xl md:border md:border-[#38221D]/20 md:bg-white md:p-2 md:shadow-lg">
+                            <li><a href="project-portfoliowebsite.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Mijn portfoliowebsite</a></li>
+                            <li><a href="project-netwerk-packet-tracer.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Netwerk in Packet Tracer</a>
+                            </li>
+                            <li><a href="project-linux-server.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Ubuntu-server in een virtuele
+                                    machine</a></li>
+                            <li><a href="project-windows-pc.html"
+                                    class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Windows-pc installeren en
+                                    beveiligen</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project
+                                    5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project
+                                    6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section aria-labelledby="hero-titel"
+            class="grid grid-cols-1 lg:grid-cols-2 items-center gap-6 overflow-hidden rounded-2xl bg-[#38221D] p-6 sm:p-10 text-[#F3D6C7]">
+            <div class="flex flex-col items-start gap-4">
+                <p class="text-xs font-bold uppercase tracking-widest">Student · Systeem- en netwerkbeheer · AP
+                    Hogeschool</p>
+                <h1 id="hero-titel" class="text-3xl md:text-5xl font-bold tracking-tight text-white">Hallo, ik ben
+                    Abdalla Ibrahim</h1>
+                <p class="max-w-xl leading-relaxed">Ik studeer Systeem- en netwerkbeheer aan AP Hogeschool in Antwerpen.
+                    Mij boeit alles wat achter het scherm gebeurt: hoe gegevens door een netwerk reizen, hoe een server
+                    blijft draaien en hoe je dat allemaal veilig houdt. Hier laat ik zien wat ik leer en wat ik bouw.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="portfolio.html"
+                        class="inline-flex items-center gap-2 rounded-full border-2 border-[#F3D6C7] bg-[#F3D6C7] px-4 py-2 text-sm font-bold text-[#38221D] hover:bg-transparent hover:text-[#F3D6C7]">Bekijk
+                        mijn projecten <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg></a>
+                    <a href="contact.html"
+                        class="inline-flex items-center gap-2 rounded-full border-2 border-[#F3D6C7] px-4 py-2 text-sm font-bold hover:bg-[#F3D6C7] hover:text-[#38221D]">Neem
+                        contact op</a>
+                </div>
+            </div>
+            <img src="images/sfeerbeeld-1.png" alt="" width="1600" height="900"
+                class="aspect-video w-full rounded-xl object-cover">
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <main id="inhoud"
+                class="lg:col-span-2 flex flex-col gap-8 bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <section aria-labelledby="over-mij" class="rounded-xl bg-[#F3D6C7]/50 p-6">
+                    <p class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A]">Over mij</p>
+                    <h2 id="over-mij" class="mt-1 text-2xl font-bold tracking-tight">Leergierig, sportief en gek op IT
+                    </h2>
+                    <p class="mt-2 max-w-2xl leading-relaxed">Ik ben Abdalla, student Systeem- en netwerkbeheer aan AP
+                        Hogeschool. Wat ik zo leuk vind aan IT is het puzzelen: uitzoeken waarom een verbinding wegvalt
+                        of een server niet opstart, en dat stap voor stap oplossen. Ik leer het liefst door te doen, in
+                        de labo's op school en thuis op mijn eigen computer. Naast mijn studie sport ik graag. Dat houdt
+                        me scherp en leert me doorzetten, ook als iets niet meteen lukt.</p>
+                    <h3 class="mt-4 text-sm font-bold">Wat ik leer</h3>
+                    <ul class="mt-2 flex flex-wrap gap-2 text-xs font-bold">
+                        <li class="rounded-full bg-white px-3 py-1">Netwerken</li>
+                        <li class="rounded-full bg-white px-3 py-1">Besturingssystemen</li>
+                        <li class="rounded-full bg-white px-3 py-1">Linux</li>
+                        <li class="rounded-full bg-white px-3 py-1">HTML en CSS</li>
+                        <li class="rounded-full bg-white px-3 py-1">Tailwind CSS</li>
+                        <li class="rounded-full bg-white px-3 py-1">Git</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="uitgelicht">
+                    <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
+                        <h2 id="uitgelicht" class="text-2xl font-bold tracking-tight">Uitgelichte projecten</h2>
+                        <a href="portfolio.html"
+                            class="inline-flex items-center gap-1 text-sm underline hover:no-underline">Alle projecten
+                            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg></a>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <article class="flex flex-col overflow-hidden rounded-xl border border-[#38221D]/20 bg-white">
+                            <img src="images/project-portfolio.png"
+                                alt="De homepage van deze portfoliowebsite in bruine en zalmroze kleuren" width="1600"
+                                height="900" class="aspect-video w-full object-cover">
+                            <div class="flex flex-1 flex-col gap-2 p-4">
+                                <ul class="flex flex-wrap gap-2">
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">Web</li>
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">School</li>
+                                </ul>
+                                <h3 class="font-bold">Mijn portfoliowebsite</h3>
+                                <p class="flex-1 text-sm">Deze website zelf: responsive gebouwd met HTML en Tailwind
+                                    CSS, met een uitklapmenu, projecten uit een JSON-bestand en een contactformulier.
+                                </p>
+                                <a href="project-portfoliowebsite.html"
+                                    class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] px-4 py-2 text-sm font-bold hover:bg-[#38221D] hover:text-white">Bekijk
+                                    project <span class="sr-only">: Mijn portfoliowebsite</span><svg aria-hidden="true"
+                                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg></a>
+                            </div>
+                        </article>
+                        <article class="flex flex-col overflow-hidden rounded-xl border border-[#38221D]/20 bg-white">
+                            <img src="images/project-netwerk.svg"
+                                alt="Netwerkschema met een router bovenaan, twee switches en daaronder telkens drie pc's"
+                                width="1600" height="900" class="aspect-video w-full object-cover">
+                            <div class="flex flex-1 flex-col gap-2 p-4">
+                                <ul class="flex flex-wrap gap-2">
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">Netwerken</li>
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">School</li>
+                                </ul>
+                                <h3 class="font-bold">Netwerk in Packet Tracer</h3>
+                                <p class="flex-1 text-sm">Twee afdelingen verbonden via een router, met een eigen
+                                    IP-plan en DHCP, ontworpen en getest in Cisco Packet Tracer.</p>
+                                <a href="project-netwerk-packet-tracer.html"
+                                    class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] px-4 py-2 text-sm font-bold hover:bg-[#38221D] hover:text-white">Bekijk
+                                    project <span class="sr-only">: Netwerk in Packet Tracer</span><svg
+                                        aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg></a>
+                            </div>
+                        </article>
+                        <article class="flex flex-col overflow-hidden rounded-xl border border-[#38221D]/20 bg-white">
+                            <img src="images/project-linux.svg"
+                                alt="Een terminalvenster met Linux-commando's zoals ssh, sudo apt update en ufw status"
+                                width="1600" height="900" class="aspect-video w-full object-cover">
+                            <div class="flex flex-1 flex-col gap-2 p-4">
+                                <ul class="flex flex-wrap gap-2">
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">Systemen</li>
+                                    <li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">School</li>
+                                </ul>
+                                <h3 class="font-bold">Ubuntu-server in een virtuele machine</h3>
+                                <p class="flex-1 text-sm">Een Linux-server in VirtualBox, beheerd via de command line en
+                                    SSH, met gebruikers, rechten en een firewall.</p>
+                                <a href="project-linux-server.html"
+                                    class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] px-4 py-2 text-sm font-bold hover:bg-[#38221D] hover:text-white">Bekijk
+                                    project <span class="sr-only">: Ubuntu-server in een virtuele machine</span><svg
+                                        aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                                        <path d="M5 12h14" />
+                                        <path d="m12 5 7 7-7 7" />
+                                    </svg></a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="flex flex-col gap-6 self-start bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <section aria-labelledby="nu-bezig">
+                    <h2 id="nu-bezig" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">Nu bezig
+                        met</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><span aria-hidden="true"
+                                class="size-2.5 shrink-0 rounded-full bg-[#38221D]"></span>Subnetting en IP-adressen
+                        </li>
+                        <li class="flex items-center gap-2"><span aria-hidden="true"
+                                class="size-2.5 shrink-0 rounded-full bg-[#38221D]"></span>Linux beheren via de command
+                            line</li>
+                        <li class="flex items-center gap-2"><span aria-hidden="true"
+                                class="size-2.5 shrink-0 rounded-full bg-[#38221D]"></span>Deze portfoliowebsite</li>
+                    </ul>
+                </section>
+                <section aria-labelledby="doelen">
+                    <h2 id="doelen" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">Mijn doelen
+                    </h2>
+                    <ol class="flex flex-col gap-4">
+                        <li class="flex items-start gap-3">
+                            <span
+                                class="flex size-8 shrink-0 items-center justify-center rounded-full border border-[#38221D]/40 text-sm"
+                                aria-hidden="true">1</span>
+                            <div>
+                                <h3 class="font-bold">Wie ik ben</h3>
+                                <p class="text-sm">Een leergierige en sportieve student die graag problemen oplost.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span
+                                class="flex size-8 shrink-0 items-center justify-center rounded-full border border-[#38221D]/40 text-sm"
+                                aria-hidden="true">2</span>
+                            <div>
+                                <h3 class="font-bold">Mijn vaardigheden</h3>
+                                <p class="text-sm">Elke week bouw ik verder aan mijn kennis van netwerken en systemen.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span
+                                class="flex size-8 shrink-0 items-center justify-center rounded-full border border-[#38221D]/40 text-sm"
+                                aria-hidden="true">3</span>
+                            <div>
+                                <h3 class="font-bold">Mijn toekomst</h3>
+                                <p class="text-sm">Zoveel mogelijk praktijkervaring opdoen in de IT-sector, te beginnen
+                                    met een stage.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+                <a href="contact.html"
+                    class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] bg-[#38221D] px-4 py-2 text-sm font-bold text-white hover:bg-white hover:text-[#38221D]">Op
+                    zoek naar een stagiair? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="size-4">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg></a>
+            </aside>
+        </div>
+
+        <footer
+            class="grid grid-cols-1 sm:grid-cols-3 items-center gap-4 rounded-2xl bg-[#38221D] p-4 text-sm text-[#F3D6C7]">
+            <p>Abdalla Ibrahim<br>Systeem- en netwerkbeheer, AP Hogeschool</p>
+            <p>Contact<br><a href="mailto:abdallasid8@gmail.com"
+                    class="underline hover:no-underline">abdallasid8@gmail.com</a></p>
+            <div class="flex items-center justify-between gap-4">
+                <p>&copy; 2026 Abdalla Ibrahim<br>Alle rechten voorbehouden</p>
+                <a href="#top"
+                    class="rounded-full border-2 border-[#F3D6C7] p-2 hover:bg-[#F3D6C7] hover:text-[#38221D]">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="size-4">
+                        <path d="m5 12 7-7 7 7" />
+                        <path d="M12 19V5" />
+                    </svg>
+                    <span class="sr-only">Terug naar boven</span>
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

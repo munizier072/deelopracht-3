@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netwerk in Packet Tracer — Abdalla Ibrahim</title>
+    <meta name="description" content="Hoe Abdalla Ibrahim in Cisco Packet Tracer een netwerk met twee afdelingen, een router en DHCP ontwierp en testte.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+</head>
+<body class="bg-[#F3D6C7] text-[#38221D]">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-bold">Naar de inhoud</a>
+
+    <div id="top" class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-4">
+        <header class="relative z-20 flex flex-wrap items-center justify-between gap-4 bg-white rounded-2xl border border-[#38221D]/20 p-4">
+            <a href="index.html" class="flex items-center gap-3 font-bold tracking-tight hover:underline">
+                <img src="images/logo.svg" alt="" width="40" height="40" class="size-10">
+                <span>Abdalla Ibrahim</span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="peer sr-only">
+            <label for="menu-toggle" class="md:hidden flex cursor-pointer items-center gap-2 rounded-lg border border-[#38221D]/20 px-3 py-2 text-sm hover:bg-[#F3D6C7]">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5"><path d="M4 6h16" /><path d="M4 12h16" /><path d="M4 18h16" /></svg>
+                Menu
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block w-full md:w-auto">
+                <ul class="flex flex-col md:flex-row md:items-center gap-1 text-sm">
+                    <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Home</a></li>
+                    <li id="portfolio-menu-item" class="relative">
+                        <div class="flex items-center">
+                            <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Portfolio</a>
+                            <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu-projecten" class="rounded-lg p-2 hover:bg-[#F3D6C7]">
+                                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4"><path d="m6 9 6 6 6-6" /></svg>
+                                <span class="sr-only">Toon projecten</span>
+                            </button>
+                        </div>
+                        <ul id="submenu-projecten" hidden class="space-y-1 pl-4 md:absolute md:right-0 md:top-full md:z-30 md:mt-2 md:w-72 md:rounded-xl md:border md:border-[#38221D]/20 md:bg-white md:p-2 md:shadow-lg">
+                            <li><a href="project-portfoliowebsite.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Mijn portfoliowebsite</a></li>
+                            <li><a href="project-netwerk-packet-tracer.html" aria-current="page" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Netwerk in Packet Tracer</a></li>
+                            <li><a href="project-linux-server.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Ubuntu-server in een virtuele machine</a></li>
+                            <li><a href="project-windows-pc.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Windows-pc installeren en beveiligen</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Project 6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-[#F3D6C7]">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <main id="inhoud" class="lg:col-span-2 bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <a href="portfolio.html" class="inline-flex items-center gap-2 text-sm underline hover:no-underline"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4"><path d="M19 12H5" /><path d="m12 19-7-7 7-7" /></svg> Terug naar het portfolio</a>
+                <ul class="mt-6 flex flex-wrap gap-2"><li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">Netwerken</li><li class="rounded-full bg-[#F3D6C7] px-3 py-1 text-xs font-bold">School</li></ul>
+                <h1 class="mt-2 text-2xl md:text-4xl font-bold tracking-tight">Netwerk in Packet Tracer</h1>
+                <p class="mt-3 max-w-2xl leading-relaxed">In dit labo ontwierp ik een netwerk voor een klein kantoor met twee afdelingen. Elke afdeling krijgt een eigen netwerk, en een router zorgt ervoor dat ze toch met elkaar kunnen communiceren. Alles bouwde en testte ik in Cisco Packet Tracer.</p>
+
+                <figure class="mt-6">
+                    <img src="images/project-netwerk.svg" alt="Netwerkschema: bovenaan een router, daaronder twee switches voor afdeling A en afdeling B, met onder elke switch drie pc's." width="1600" height="1000" class="h-auto w-full rounded-xl border border-[#38221D]/20">
+                    <figcaption class="mt-2 text-xs">Het netwerkschema: één router, twee switches en een apart netwerk per afdeling.</figcaption>
+                </figure>
+
+                <section aria-labelledby="doel" class="mt-8 max-w-2xl">
+                    <h2 id="doel" class="text-xl font-bold tracking-tight mb-2">Doel</h2>
+                    <p class="leading-relaxed">Begrijpen hoe toestellen in verschillende netwerken met elkaar praten. Ik moest zelf een IP-plan opstellen, de router en switches configureren en bewijzen dat elke pc de andere kan bereiken.</p>
+                </section>
+
+                <section aria-labelledby="gemaakt" class="mt-8 max-w-2xl">
+                    <h2 id="gemaakt" class="text-xl font-bold tracking-tight mb-3">Wat ik maakte</h2>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg><span>Een IP-plan met een apart subnet per afdeling, zelf berekend met subnetting.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg><span>Een router met een interface en een gateway voor elke afdeling.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg><span>DHCP op de router, zodat elke pc automatisch een IP-adres krijgt.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg><span>Een basisbeveiliging op de router en switches: wachtwoorden, een banner en versleutelde wachtwoorden.</span></li>
+                        <li class="flex gap-3"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg><span>Een testplan waarmee ik met ping en traceroute controleerde of elke verbinding werkt.</span></li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="aanpak" class="mt-8 max-w-2xl">
+                    <h2 id="aanpak" class="text-xl font-bold tracking-tight mb-3">Aanpak</h2>
+                    <ol class="list-decimal list-outside space-y-2 pl-5 text-sm leading-relaxed marker:font-bold">
+                        <li>Ik tekende eerst het netwerk op papier en berekende de subnetten en adressen.</li>
+                        <li>Daarna plaatste ik de toestellen in Packet Tracer en verbond ik ze met de juiste kabels.</li>
+                        <li>Via de command line van Cisco IOS stelde ik de router, de switches en DHCP in.</li>
+                        <li>Tot slot testte ik elke verbinding en zocht ik fouten op met show-commando's tot alles werkte.</li>
+                    </ol>
+                </section>
+
+                <section aria-labelledby="geleerd" class="mt-8 max-w-2xl rounded-xl bg-[#F3D6C7]/50 p-6">
+                    <h2 id="geleerd" class="text-xl font-bold tracking-tight mb-2">Wat ik leerde</h2>
+                    <p class="text-sm leading-relaxed">Ik leerde dat een goed IP-plan het halve werk is: wie vooraf rekent, moet achteraf minder zoeken. Ik leerde ook systematisch fouten opsporen. Met ping, traceroute en show-commando's sluit je stap voor stap uit waar het probleem zit: bij de pc, de switch of de router.</p>
+                </section>
+                <nav aria-label="Andere projecten" class="mt-10 grid grid-cols-2 gap-4">
+                    <a href="project-portfoliowebsite.html" class="flex flex-col rounded-xl border border-[#38221D]/20 p-4 hover:bg-[#F3D6C7]/50"><span class="text-xs">Vorig project</span><span class="font-bold">Mijn portfoliowebsite</span></a>
+                    <a href="project-linux-server.html" class="flex flex-col rounded-xl border border-[#38221D]/20 p-4 text-right hover:bg-[#F3D6C7]/50"><span class="text-xs">Volgend project</span><span class="font-bold">Ubuntu-server in een virtuele machine</span></a>
+                </nav>
+            </main>
+
+            <aside class="flex flex-col gap-6 self-start bg-white rounded-2xl border border-[#38221D]/20 p-4 sm:p-6">
+                <section aria-labelledby="info-titel">
+                    <h2 id="info-titel" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">Projectinfo</h2>
+                    <dl class="space-y-2 text-sm">
+                        <div><dt class="font-bold">Soort</dt><dd>Labo-opdracht</dd></div>
+                        <div><dt class="font-bold">Jaar</dt><dd>2026</dd></div>
+                        <div><dt class="font-bold">Status</dt><dd>Afgerond</dd></div>
+                    </dl>
+                </section>
+                <section aria-labelledby="tech-titel">
+                    <h2 id="tech-titel" class="text-xs font-bold uppercase tracking-widest text-[#8A4B3A] mb-3">Technologieën</h2>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg> Cisco Packet Tracer</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg> Cisco IOS</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg> IPv4 en subnetting</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg> DHCP</li>
+                        <li class="flex items-center gap-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0"><path d="M20 6 9 17l-5-5" /></svg> ping en traceroute</li>
+                    </ul>
+                </section>
+                <a href="portfolio.html" class="self-start inline-flex items-center gap-2 rounded-full border-2 border-[#38221D] px-4 py-2 text-sm font-bold hover:bg-[#38221D] hover:text-white"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4"><path d="M19 12H5" /><path d="m12 19-7-7 7-7" /></svg> terug naar portfolio</a>
+            </aside>
+        </div>
+
+        <footer class="grid grid-cols-1 sm:grid-cols-3 items-center gap-4 rounded-2xl bg-[#38221D] p-4 text-sm text-[#F3D6C7]">
+            <p>Abdalla Ibrahim<br>Systeem- en netwerkbeheer, AP Hogeschool</p>
+            <p>Contact<br><a href="mailto:abdallasid8@gmail.com" class="underline hover:no-underline">abdallasid8@gmail.com</a></p>
+            <div class="flex items-center justify-between gap-4">
+                <p>&copy; 2026 Abdalla Ibrahim<br>Alle rechten voorbehouden</p>
+                <a href="#top" class="rounded-full border-2 border-[#F3D6C7] p-2 hover:bg-[#F3D6C7] hover:text-[#38221D]">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></svg>
+                    <span class="sr-only">Terug naar boven</span>
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <rect width="1600" height="900" fill="#E9DCCB"/>
+  <g fill="none" stroke="#5A3E33" stroke-width="5" stroke-linecap="round">
+    <path d="M800 210 L480 400 M800 210 L1120 400"/>
+    <path d="M480 440 L300 620 M480 440 L480 620 M480 440 L660 620"/>
+    <path d="M1120 440 L940 620 M1120 440 L1120 620 M1120 440 L1300 620"/>
+    <circle cx="800" cy="180" r="56" fill="#E9DCCB"/>
+    <path d="M770 180h60M800 150v60"/>
+    <rect x="400" y="390" width="160" height="60" rx="14" fill="#E9DCCB"/>
+    <rect x="1040" y="390" width="160" height="60" rx="14" fill="#E9DCCB"/>
+    <g fill="#E9DCCB">
+      <rect x="255" y="610" width="90" height="62" rx="10"/><rect x="435" y="610" width="90" height="62" rx="10"/><rect x="615" y="610" width="90" height="62" rx="10"/>
+      <rect x="895" y="610" width="90" height="62" rx="10"/><rect x="1075" y="610" width="90" height="62" rx="10"/><rect x="1255" y="610" width="90" height="62" rx="10"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#5A3E33" text-anchor="middle" font-size="26">
+    <text x="480" y="428">SWITCH A</text><text x="1120" y="428">SWITCH B</text>
+    <text x="800" y="275">ROUTER</text>
+  </g>
+  <rect x="95" y="745" width="790" height="110" rx="18" fill="#5A3E33"/>
+  <text x="135" y="817" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#E9DCCB">NETWERK IN PACKET TRACER</text>
+</svg>

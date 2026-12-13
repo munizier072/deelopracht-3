@@ -1,0 +1,104 @@
+[
+    {
+        "titel": "Mijn portfoliowebsite",
+        "samenvatting": "Deze website zelf: responsive gebouwd met HTML en Tailwind CSS, met een uitklapmenu, projecten uit een JSON-bestand en een contactformulier.",
+        "afbeelding": "images/project-portfolio.png",
+        "alt": "De homepage van deze portfoliowebsite in bruine en zalmroze kleuren",
+        "link": "project-portfoliowebsite.html",
+        "tags": [
+            "Web",
+            "School"
+        ],
+        "categorieen": [
+            "web",
+            "school"
+        ],
+        "klaar": true,
+        "soort": "Schoolopdracht (deelopdracht 3)",
+        "jaar": "2026",
+        "beschrijving": "Hoe Abdalla Ibrahim zijn portfoliowebsite bouwde met HTML, Tailwind CSS en JavaScript: het doel, de aanpak en wat hij leerde."
+    },
+    {
+        "titel": "Netwerk in Packet Tracer",
+        "samenvatting": "Twee afdelingen verbonden via een router, met een eigen IP-plan en DHCP, ontworpen en getest in Cisco Packet Tracer.",
+        "afbeelding": "images/project-netwerk.svg",
+        "alt": "Netwerkschema met een router bovenaan, twee switches en daaronder telkens drie pc's",
+        "link": "project-netwerk-packet-tracer.html",
+        "tags": [
+            "Netwerken",
+            "School"
+        ],
+        "categorieen": [
+            "netwerken",
+            "school"
+        ],
+        "klaar": true,
+        "soort": "Labo-opdracht",
+        "jaar": "2026",
+        "beschrijving": "Hoe Abdalla Ibrahim in Cisco Packet Tracer een netwerk met twee afdelingen, een router en DHCP ontwierp en testte."
+    },
+    {
+        "titel": "Ubuntu-server in een virtuele machine",
+        "samenvatting": "Een Linux-server in VirtualBox, beheerd via de command line en SSH, met gebruikers, rechten en een firewall.",
+        "afbeelding": "images/project-linux.svg",
+        "alt": "Een terminalvenster met Linux-commando's zoals ssh, sudo apt update en ufw status",
+        "link": "project-linux-server.html",
+        "tags": [
+            "Systemen",
+            "School"
+        ],
+        "categorieen": [
+            "systemen",
+            "school"
+        ],
+        "klaar": true,
+        "soort": "Labo-opdracht",
+        "jaar": "2026",
+        "beschrijving": "Hoe Abdalla Ibrahim een Ubuntu-server installeerde in VirtualBox en die beheerde via de command line en SSH."
+    },
+    {
+        "titel": "Windows-pc installeren en beveiligen",
+        "samenvatting": "Een Windows 11-computer van nul geïnstalleerd en klaargemaakt voor een gebruiker: accounts, updates, beveiliging en back-ups.",
+        "afbeelding": "images/project-windows.svg",
+        "alt": "Een computerscherm met vier vensters en een schild als symbool voor beveiliging",
+        "link": "project-windows-pc.html",
+        "tags": [
+            "Systemen",
+            "School"
+        ],
+        "categorieen": [
+            "systemen",
+            "school"
+        ],
+        "klaar": true,
+        "soort": "Labo-opdracht",
+        "jaar": "2026",
+        "beschrijving": "Hoe Abdalla Ibrahim een Windows 11-pc installeerde en beveiligde met aparte accounts, updates, Defender en back-ups."
+    },
+    {
+        "titel": "Project 5",
+        "samenvatting": "Dit project komt binnenkort online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-5.html",
+        "tags": [],
+        "categorieen": [],
+        "klaar": false,
+        "soort": "Nog te bepalen",
+        "jaar": "2026",
+        "beschrijving": "Een project van Abdalla Ibrahim, student systeem- en netwerkbeheer. Dit project komt binnenkort online."
+    },
+    {
+        "titel": "Project 6",
+        "samenvatting": "Dit project komt binnenkort online.",
+        "afbeelding": "images/binnenkort.svg",
+        "alt": "Afbeelding komt binnenkort",
+        "link": "project-6.html",
+        "tags": [],
+        "categorieen": [],
+        "klaar": false,
+        "soort": "Nog te bepalen",
+        "jaar": "2026",
+        "beschrijving": "Een project van Abdalla Ibrahim, student systeem- en netwerkbeheer. Dit project komt binnenkort online."
+    }
+]

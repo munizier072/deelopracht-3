@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Vervang https://abdalla-ibrahim.netlify.app door het echte adres van je site op Netlify -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://abdalla-ibrahim.netlify.app/index.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/portfolio.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-portfoliowebsite.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-netwerk-packet-tracer.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-linux-server.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-windows-pc.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-5.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/project-6.html</loc></url>
+    <url><loc>https://abdalla-ibrahim.netlify.app/contact.html</loc></url>
+</urlset>

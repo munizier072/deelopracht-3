@@ -1,0 +1,36 @@
+/* Eigen CSS bovenop Tailwind */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* De huidige pagina in het menu */
+nav a[aria-current="page"] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Duidelijke focus voor wie met het toetsenbord navigeert */
+:focus-visible {
+    outline: 3px solid #38221D;
+    outline-offset: 2px;
+}
+
+/* Focus op de verborgen checkbox tonen op de menuknop */
+#menu-toggle:focus-visible + label {
+    outline: 3px solid #38221D;
+    outline-offset: 2px;
+}
+
+/* In de donkere blokken een lichte focusrand */
+footer :focus-visible,
+section.bg-\[\#38221D\] :focus-visible {
+    outline-color: #F3D6C7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
