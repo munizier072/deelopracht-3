@@ -79,37 +79,66 @@
 
                 <section aria-labelledby="aanpak" class="mt-8 max-w-2xl">
                     <h2 id="aanpak" class="text-xl font-bold tracking-tight mb-3">Aanpak</h2>
-                     <table class="netwerktabel">
-        <caption>Toestellen en functies per afdeling</caption>
+                     <table class="w-full table-fixed border-collapse text-sm wrap-anywhere">
 
-        <thead>
+        <caption class="text-left font-semibold mb-2">
+            Toestellen en functies per afdeling
+        </caption>
+
+        <thead class="bg-[#38221D] text-white">
             <tr>
-                <th scope="col">Onderdeel</th>
-                <th scope="col">Aantal</th>
-                <th scope="col">Functie</th>
+                <th scope="col" class="border border-[#D6B6A5] p-2 text-left">
+                    Onderdeel
+                </th>
+                <th scope="col" class="border border-[#D6B6A5] p-2 text-left">
+                    Aantal
+                </th>
+                <th scope="col" class="border border-[#D6B6A5] p-2 text-left">
+                    Functie
+                </th>
             </tr>
         </thead>
 
-        <tbody>
+        <tbody class="bg-white text-[#38221D]">
             <tr>
-                <th scope="row">Afdeling A</th>
-                <td>1 switch, 3 pc's</td>
-                <td>Eigen subnet</td>
+                <th scope="row" class="border border-[#D6B6A5] p-2 text-left">
+                    Afdeling A
+                </th>
+                <td class="border border-[#D6B6A5] p-2">
+                    1 switch, 3 pc's
+                </td>
+                <td class="border border-[#D6B6A5] p-2">
+                    Eigen subnet
+                </td>
+            </tr>
+
+            <tr class="bg-[#F3D6C7]">
+                <th scope="row" class="border border-[#D6B6A5] p-2 text-left">
+                    Afdeling B
+                </th>
+                <td class="border border-[#D6B6A5] p-2">
+                    1 switch, 3 pc's
+                </td>
+                <td class="border border-[#D6B6A5] p-2">
+                    Eigen subnet
+                </td>
             </tr>
 
             <tr>
-                <th scope="row">Afdeling B</th>
-                <td>1 switch, 3 pc's</td>
-                <td>Eigen subnet</td>
-            </tr>
-
-            <tr>
-                <th scope="row">Router</th>
-                <td>1</td>
-                <td>Routing en DHCP</td>
+                <th scope="row" class="border border-[#D6B6A5] p-2 text-left">
+                    Router
+                </th>
+                <td class="border border-[#D6B6A5] p-2">
+                    1
+                </td>
+                <td class="border border-[#D6B6A5] p-2">
+                    Routing en DHCP
+                </td>
             </tr>
         </tbody>
+
     </table>
+        
                     <ol class="list-decimal list-outside space-y-2 pl-5 text-sm leading-relaxed marker:font-bold">
                         <li>Ik tekende eerst het netwerk op papier en berekende de subnetten en adressen.</li>
                         <li>Daarna plaatste ik de toestellen in Packet Tracer en verbond ik ze met de juiste kabels.</li>
